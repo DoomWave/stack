@@ -3,13 +3,15 @@ public class main {
     public static void main(String[] args) {
 
         Stack<String> stack = new Stack<String>();
-
-
-        stack.push("Minecraft");
-        stack.push("Skyrim");
-        stack.push("Red Dead Redemption 2");
-        stack.push("Fallout 4");
-        stack.push("Gears of War");
+        //favorite games
+//        stack.push("Minecraft");
+//        stack.push("Skyrim");
+//        stack.push("Red Dead Redemption 2");
+//        stack.push("Fallout 4");
+//        stack.push("Gears of War");
+//        stack.push("Ultrakill");
+//
+//        System.out.println(stack);
         //.push() is to add a object in the top
         //.pop() is to remove the top object
 //        String myFavGame = stack.pop();
@@ -22,5 +24,18 @@ public class main {
 //          }
 
 
+        //favorite movies
+        stack.push("The Goonies");
+        stack.push("Django Unchained");
+        stack.push("Ghostbusters");
+        stack.push("Godzilla vs SpaceGodzilla");
+        stack.push("Deadpool and Wolverine");
+
+
+//        System.out.println(stack);
+//        String myFavMovie = stack.pop();
+//        System.out.println(myFavMovie);
+
+        
     }
 }
